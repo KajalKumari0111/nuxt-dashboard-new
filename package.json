@@ -2,6 +2,7 @@
   "name": "my-dashboard",
   "type": "module",
   "private": true,
+  "packageManager": "pnpm@10.12.4",
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
